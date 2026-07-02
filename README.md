@@ -2,7 +2,7 @@
 
 A real-time server monitoring solution built on **AWS EC2**, using **Prometheus**, **Node Exporter**, and **Grafana** to track and visualize live CPU usage (and other system metrics) of a client server through interactive dashboards.
 
-![Grafana Dashboard](screenshots/grafana-dashboard.png)
+![Grafana Dashboard](grafana-dashboard.png)
 
 ## 📌 Overview
 
@@ -69,7 +69,7 @@ Based on the inbound rules configured for this project:
 | 9090 | TCP      | Prometheus web UI                 |
 | 9100 | TCP      | Node Exporter metrics endpoint    |
 
-![Security Group Rules](screenshots/security-group-rules.png)
+![Security Group Rules](security-group-rules.png)
 
 > Grafana's default UI port (3000) should also be opened if accessing it directly rather than through a reverse proxy on port 80/443.
 
@@ -82,7 +82,7 @@ Two `t3.micro` instances were launched in the `ap-south-1` (Mumbai) region:
 | Monitor Team  | Prometheus + Grafana server   | t3.micro       |
 | Client server | Server being monitored (Node Exporter) | t3.micro |
 
-![EC2 Instances](screenshots/ec2-instances.png)
+![EC2 Instances](ec2-instances.png)
 
 ## 🚀 Setup & Installation
 
@@ -159,11 +159,11 @@ Grafana will be available at `http://<monitor-ec2-public-ip>:3000` (default logi
 
 Once set up, the Grafana dashboard shows live, interactive graphs of the client server's CPU, memory, network, and uptime. Any spike or drop in CPU load is immediately reflected on the dashboard:
 
-![Client Server CPU Monitoring](screenshots/client-server-monitoring.png)
+![Client Server CPU Monitoring](client-server-monitoring.png)
 
 The AWS CloudWatch monitoring tab on the Monitor Team instance itself also shows resource usage during dashboard operation:
 
-![Monitor Team Instance Metrics](screenshots/monitor-server-instance.png)
+![Monitor Team Instance Metrics](monitor-server-instance.png)
 
 ## 🔮 Future Improvements
 
@@ -179,6 +179,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 👤 Author
 
-Your Name
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Name](https://linkedin.com/in/yourprofile)
+**mvmahajan12-sketch**
+- GitHub: [@mvmahajan12-sketch](https://github.com/mvmahajan12-sketch)
+- Repository: [Aws-Monitoring](https://github.com/mvmahajan12-sketch/Aws-Monitoring)
+
